@@ -1,3 +1,4 @@
+#include "pch.h"
 #include "threadsValidator.h"
 
 bool ThreadsValidator::validateCreate(const std::string& title, const std::string& uuid, int& createdId,std::string& errorMessage)
